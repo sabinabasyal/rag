@@ -1,0 +1,19 @@
+# Environments
+.venv/
+.env
+venv/
+
+# Project specific data
+**/chroma/
+**/counter.txt
+**/election_news_multi.json
+**/article.jsonl
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
